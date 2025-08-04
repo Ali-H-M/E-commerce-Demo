@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BestBuy</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="icon/webicon.ico">
+</head>
+
+<body>
+  <header>
+    <div class="header-left">
+      <h2>Best<span>Buy</span></h2>
+    </div>
+
+    <div class="header-midd">
+      <form action="#" method="post">
+        <select class="catagory-select">
+          <option value="all">All</option>
+          <option value="cloths">Clothes</option>
+          <option value="electronics">Games</option>
+          <option value="books">Books</option>
+          <option value="food">Food</option>
+        </select>
+        <input class="searchbar" type="text" placeholder="Search" />
+        <button type="submit">Go</button>
+      </form>
+    </div>
+    <div class="header-right">
+      <nav>
+        <select class="language-select">
+          <option value="en">English</option>
+          <option value="ar">Arabic</option>
+        </select>
+        <ul>
+          <li class="YA"><a href="signin/index.html">Your Account</a></li>
+          <li><a href="#">Your Orders</a></li>
+          <li><a href="#">Prime</a></li>
+        </ul>
+        <a href="#" class="cart-link">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <p class="cart-count" id="cart-count">0</p>
+        </a>
+      </nav>
+    </div>
+  </header>
+  <div class="sidebar">
+    <span>
+      <a href="#td">today's deals</a>
+      <a href="#cs">Customer Service</a>
+      <a href="#gc">Gift Cards</a>
+    </span>
+    <h2>Contact Us</h2>
+  </div>
+  </div>
+
+  <div class="explore">
+    <h2>Explore our latest products</h2>
+  </div>
+
+  <main>
+
+    <div class="product-list" id="product-container">
+      <div class="loading">Loading products...</div>
+    </div>
+
+  </main>
+
+
+  <footer>
+    <div class="backtotop">
+      <span href="#" class="back"> Back to top</span>
+    </div>
+  </footer>
+
+  <script src="productlits.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
